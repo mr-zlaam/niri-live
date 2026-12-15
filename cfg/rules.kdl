@@ -13,7 +13,7 @@ window-rule {
     draw-border-with-background false
 
     // Sets windows to 12% transparent so Niri can reveal the blur underneath
-    opacity 0.85
+    opacity 0.90 //update it later to add blur mod
 
     // Configures the backend rendering pipeline for high-fidelity blur
     background-effect {
